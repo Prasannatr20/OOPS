@@ -1,0 +1,12 @@
+package inheritance;
+
+public class Main1 {
+
+	public static void main(String[] args)
+	{
+		Puppy p= new Puppy();
+		p.eat();
+		p.sound();
+		p.weeps();
+	}
+}
